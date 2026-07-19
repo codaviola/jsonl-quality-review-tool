@@ -1,0 +1,4 @@
+{"record_id":"INVALID_PROFILE_RULES","title":"가상 프로필 오류","source":"synthetic","text":"선택 항목 A와 B를 확인하세요.","assets":{"asset_demo":{"kind":"picture","format":"markup"}},"review":{"mode":"visual_choice","options":{"A":"A","B":""},"labels":{"shape":"shape"},"page_refs":[]}}
+{"record_id":"INVALID_TEXT_PATTERNS","title":"가상 문자열 오류","source":"synthetic","text":"중복 //// 구분자와 문자열 끝 개행\n","assets":{},"review":{"mode":"text_review","options":{},"labels":{"topic":"예제"},"page_refs":[1]}}
+{"record_id":"INVALID_TAG_BOUNDARY","title":"가상 태그 문장 분절","source":"synthetic","text":"이것은\n<tag_demo_99>\n모양입니다.","assets":{"tag_demo_99":{"kind":"picture","format":"raster"}},"review":{"mode":"text_review","options":{},"labels":{"topic":"예제"},"page_refs":[1]}}
+{"record_id":"INVALID_JSON","text":"닫는 따옴표가 없습니다.}
